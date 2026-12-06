@@ -3570,5 +3570,7 @@
  "{0}: {1}, in {2}": "{0}: {1}, en {2}",
  "{0}: {1}: {2} won, in {3}": "{0}: {1}: ganó {2}, en {3}",
  "The rival ruled by the AI": "El rival gobernado por la IA",
- "This browser remembers your seats. To play from another device, open there the seat link your table gives you. A year passes when every player has ended it, or when the table's clock runs out; a table nobody has open for half an hour closes.": "Este navegador recuerda tus puestos. Para jugar desde otro dispositivo, abre allí el enlace del puesto que te da tu mesa. Un año pasa cuando todos los jugadores lo terminan, o cuando se agota el reloj de la mesa; una mesa que nadie tiene abierta durante media hora se cierra."
+ "This browser remembers your seats. To play from another device, open there the seat link your table gives you. A year passes when every player has ended it, or when the table's clock runs out; a table nobody has open for half an hour closes.": "Este navegador recuerda tus puestos. Para jugar desde otro dispositivo, abre allí el enlace del puesto que te da tu mesa. Un año pasa cuando todos los jugadores lo terminan, o cuando se agota el reloj de la mesa; una mesa que nadie tiene abierta durante media hora se cierra.",
+ "Years: a whole number from 5 to 100.": "Años: un número entero del 5 al 100.",
+ "The seed is a whole number, 0 or more; leave it empty for a random Europe.": "La semilla es un número entero, 0 o más; déjala vacía para una Europa al azar."
 }
